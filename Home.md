@@ -9,5 +9,7 @@ and stores data in PostgreSQL. Containers are managed with Bash scripts.
 - [[Week 3 Progress]]
 
 ## Links
-- Project board: SIS Project (Projects tab)
+- Repository: https://github.com/emirhanio/sis-project
+- Release v1.0: https://github.com/emirhanio/sis-project/releases/tag/v1.0
+- CI: https://github.com/emirhanio/sis-project/actions
 - Docker Hub: https://hub.docker.com/r/hasanemirhan/sis-project-app
