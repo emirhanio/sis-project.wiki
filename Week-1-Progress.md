@@ -19,3 +19,8 @@
 - Wait for database readiness with `pg_isready`
 - Implement `stop.sh` and `status.sh`
 - Multi-stage Dockerfile and first image push to Docker Hub
+
+## Results
+- 9 commits, 3 issues, 3 pull requests with self-review
+- Image builds and runs locally
+- start.sh and stop.sh skeletons are shellcheck clean
