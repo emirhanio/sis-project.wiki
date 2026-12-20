@@ -18,6 +18,7 @@
 - 16/16 tests pass, including a transaction rollback test
 - CI is green
 - All six scripts are idempotent where needed and shellcheck clean
+- Release v1.0 on GitHub, image v1.0 on Docker Hub
 
 ## Problems
 - Tests crashed (double free) on a newer Ubuntu host; solved by building
