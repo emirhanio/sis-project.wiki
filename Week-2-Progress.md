@@ -15,3 +15,11 @@
 - Data persists across stop/start thanks to the named volume
 - All scripts are shellcheck clean
 - Docker Hub: https://hub.docker.com/r/hasanemirhan/sis-project-app
+
+## Problems and solutions
+- PostgreSQL 18 refused to start with the volume at /var/lib/postgresql/data;
+  mounted the volume at /var/lib/postgresql instead (new layout in 18).
+- pg_isready could report "ready" while PostgreSQL was still initializing;
+  added -h localhost so only the real TCP server counts as ready.
+- The app container could not write logs as the non-root user;
+  ./sis runs it with the host user id and mounts logs/ from the host.
